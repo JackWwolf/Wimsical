@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this monograph, theoretical framework, or verification code in your research, please cite it as below."
+title: "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5 Master Monograph)"
+subtitle: "A Covariant, Zero-Free-Parameter Framework: From Quantum-Bounce Horizons to Full-Sky 3D Spherical Standing-Wave Interference"
+version: "7.5"
+date-released: "2026-11-27"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Chen"
+    given-names: "Yen-Hao"
+    orcid: "https://orcid.org/0009-0007-2299-0913"
+    affiliation: "Independent Researcher, Hsinchu, Taiwan"
+    email: "jackwolf1970@gmail.com"
+keywords:
+  - "WIMSICAL"
+  - "Geometric-Entropic-Electromagnetic Model"
+  - "GEE v7.5"
+  - "Zero-Free-Parameter Cosmology"
+  - "Sturm-Liouville Boundary Eigenmodes"
+  - "3D Spherical Standing-Wave Interference"
+  - "Quantum-Bounce Horizon"
+  - "Bose-Einstein Blackbody Cavity"
+abstract: >-
+  WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5) unifies
+  gravitational, geometric-elastic, thermodynamic-entropic, and chiral magnetohydrodynamic
+  interactions via a single 4D covariant action with zero free fudge parameters.

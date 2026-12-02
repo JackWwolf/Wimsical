@@ -1,26 +1,37 @@
 cff-version: 1.2.0
-message: "If you use this monograph, theoretical framework, or verification code in your research, please cite it as below."
-title: "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5 Master Monograph)"
-subtitle: "A Covariant, Zero-Free-Parameter Framework: From Quantum-Bounce Horizons to Full-Sky 3D Spherical Standing-Wave Interference"
-version: "7.5"
-date-released: "2026-11-27"
+message: "If you use this theoretical framework, monograph, or verification suite in your research, please cite it as below."
+type: software
+title: "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.1 Revised Master Monograph)"
+version: "v7.5.1"
+date-released: "2026-12-03"
 license: "CC-BY-4.0"
+repository-code: "https://github.com/JackWwolf/Wimsical"
+url: "https://github.com/JackWwolf/Wimsical"
+abstract: >-
+  WIMSICAL (The Global Geometric-Entropic-Electromagnetic Model, GEE v7.5.1) unifies
+  gravitational curvature interactions, geometric elastic bounce dynamics,
+  thermodynamic-informational entropic interactions, and chiral magnetohydrodynamics
+  (Chiral MHD) through a single four-dimensional covariant action principle
+  operating under the strict premise of Zero Free Fudge Parameters. Grounded in
+  Bose-Einstein quantum statistics, classical Sturm-Liouville boundary-value theory,
+  and observational cosmology, GEE v7.5.1 derives all locked constants from first
+  principles, resolves the Hubble tension, derives achromatic cosmic birefringence
+  (0.3387 deg) and galactic spin chirality (51.75%) forward via Copernican reference
+  frame inversion, establishes decoupled macro-cycle chronology and de-waved true
+  radial shell coordinates, and passes a 53-system multi-population forensic audit
+  with zero outliers.
 authors:
   - family-names: "Chen"
     given-names: "Yen-Hao"
+    email: "jackwolf1970@gmail.com"
     orcid: "https://orcid.org/0009-0007-2299-0913"
     affiliation: "Independent Researcher, Hsinchu, Taiwan"
-    email: "jackwolf1970@gmail.com"
 keywords:
+  - "Quantum Gravity"
+  - "Entropic Gravity"
+  - "Cosmic Birefringence"
+  - "Hubble Tension"
+  - "Spherical Standing Waves"
+  - "Chiral Magnetohydrodynamics"
   - "WIMSICAL"
-  - "Geometric-Entropic-Electromagnetic Model"
-  - "GEE v7.5"
-  - "Zero-Free-Parameter Cosmology"
-  - "Sturm-Liouville Boundary Eigenmodes"
-  - "3D Spherical Standing-Wave Interference"
-  - "Quantum-Bounce Horizon"
-  - "Bose-Einstein Blackbody Cavity"
-abstract: >-
-  WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5) unifies
-  gravitational, geometric-elastic, thermodynamic-entropic, and chiral magnetohydrodynamic
-  interactions via a single 4D covariant action with zero free fudge parameters.
+  - "GEE v7.5.1"

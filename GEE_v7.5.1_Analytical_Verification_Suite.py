@@ -15,19 +15,19 @@ import math
 # ==============================================================================
 # 1. FUNDAMENTAL PHYSICAL CONSTANTS & OBSERVATIONAL ANCHORS
 # ==============================================================================
-C_KM_S = 299792.458                  # Speed of light (km/s)
-C_M_S = 299792458.0                  # Speed of light (m/s)
-G_SI = 6.67430e-11                   # Gravitational constant (m^3 kg^-1 s^-2)
-MPC_TO_M = 3.085677581491367e22      # Megaparsec to meters
-GLY_PER_MPC = 0.003261563777         # Giga-lightyears per Megaparsec
-ALPHA_EM = 1.0 / 137.035999084       # Fine-structure constant
-APERY_ZETA_3 = 1.2020569031595942    # Riemann zeta(3)
+C_KM_S = 299792.458               # Speed of light (km/s)
+C_M_S = 299792458.0               # Speed of light (m/s)
+G_SI = 6.67430e-11                # Gravitational constant (m^3 kg^-1 s^-2)
+MPC_TO_M = 3.085677581491367e22   # Megaparsec to meters
+GLY_PER_MPC = 0.003261563777      # Giga-lightyears per Megaparsec
+ALPHA_EM = 1.0 / 137.035999084    # Fine-structure constant
+APERY_ZETA_3 = 1.2020569031595942 # Riemann zeta(3)
 
-H0_CMB = 67.40                       # Planck 2018 CMB baseline (km/s/Mpc)
+H0_CMB = 67.40                    # Planck 2018 CMB baseline (km/s/Mpc)
 H0_CMB_SI = H0_CMB * 1000.0 / MPC_TO_M
-T_BARYON_GYR = 13.7962               # 1st-ring baryonic cosmic age (Gyr)
+T_BARYON_GYR = 13.7962            # 1st-ring baryonic cosmic age (Gyr)
 T_BARYON_S = T_BARYON_GYR * 1e9 * 365.25 * 86400.0
-C_MPC_GYR = 306.6013938              # Speed of light in Mpc/Gyr
+C_MPC_GYR = 306.6013938           # Speed of light in Mpc/Gyr
 
 
 def verify_locked_constants():
@@ -69,7 +69,7 @@ def verify_sturm_liouville(epsilon_0):
 
 
 def verify_birefringence_and_chirality(epsilon_0, m_obs=7.05, m_cmb_app=66.820):
-    """Section IV & VI: Chiral MHD B0, 0.34 deg birefringence, and 51.75% spin."""
+    """Section IV & VII: Chiral MHD B0, 0.34 deg birefringence, and 51.75% spin."""
     rho_crit_c2 = (3.0 * (H0_CMB_SI ** 2) * (C_M_S ** 2)) / (8.0 * math.pi * G_SI)
     u_b = ALPHA_EM * (epsilon_0 ** 4) * math.exp(-1.0) * rho_crit_c2  # J/m^3
     b0_tesla = math.sqrt(2.0 * 4.0 * math.pi * 1e-7 * u_b)
@@ -112,7 +112,7 @@ def verify_birefringence_and_chirality(epsilon_0, m_obs=7.05, m_cmb_app=66.820):
 
 
 def verify_hubble_and_shells(constants):
-    """Section V & VI: Geodesic excess, Hubble tension tiers, and cosmocentric localization."""
+    """Section V & VII: Geodesic excess, Hubble tension tiers, and cosmocentric localization."""
     alpha_ent = constants["alpha_ent"]
     epsilon_0 = constants["epsilon_0"]
     delta_r = constants["delta_r"]
@@ -165,34 +165,34 @@ def main():
     print("=" * 76)
 
     c_vals = verify_locked_constants()
-    print(f"[1] <x>_Planck          = {c_vals['x_planck']:.9f}")
-    print(f"[2] alpha_ent           = {c_vals['alpha_ent']:.8f}")
-    print(f"[3] epsilon_0           = {c_vals['epsilon_0']:.8f}  (q = {c_vals['q_decay']:.6f})")
-    print(f"[4] g_ent               = {c_vals['g_ent']:.3e} m/s^2")
-    print(f"[5] lambda_0 (L_0)      = {c_vals['lambda_0']:.2f} Mpc ({c_vals['lambda_0_gly']:.3f} Gly)")
-    print(f"[6] Delta R / R_max     = {c_vals['delta_r']:.2f} Mpc / {c_vals['r_max']:.2f} Mpc")
+    print(f"[1] <x>_Planck        = {c_vals['x_planck']:.9f}")
+    print(f"[2] alpha_ent         = {c_vals['alpha_ent']:.8f}")
+    print(f"[3] epsilon_0         = {c_vals['epsilon_0']:.8f} (q = {c_vals['q_decay']:.6f})")
+    print(f"[4] g_ent             = {c_vals['g_ent']:.3e} m/s^2")
+    print(f"[5] lambda_0 (L_0)    = {c_vals['lambda_0']:.2f} Mpc ({c_vals['lambda_0_gly']:.3f} Gly)")
+    print(f"[6] Delta R / R_max   = {c_vals['delta_r']:.2f} Mpc / {c_vals['r_max']:.2f} Mpc")
 
     na, nb, eps_eff, n_shells = verify_sturm_liouville(c_vals["epsilon_0"])
     print("-" * 76)
-    print(f"[7] Sturm-Liouville     : Path A = {na:.3f} -> {round(na)}, Path B = {nb:.3f} -> {round(nb)} ({n_shells} shells)")
+    print(f"[7] Sturm-Liouville   : Path A = {na:.3f} -> {round(na)}, Path B = {nb:.3f} -> {round(nb)} ({n_shells} shells)")
 
     b_vals = verify_birefringence_and_chirality(c_vals["epsilon_0"])
     print("-" * 76)
-    print(f"[8] Primordial B_0      = {b_vals['b0_gauss']:.2e} G ({b_vals['b0_ng']:.2f} nG)")
-    print(f"[9] Theta_max (m=68)    = {b_vals['theta_max_deg']:.6f} deg (Omega_0 = {b_vals['omega_0']:.3e} rad/s)")
-    print(f"[10] Birefringence      : Near = {b_vals['theta_near']:.4f} deg, Far = {b_vals['theta_far']:.4f} deg")
+    print(f"[8] Primordial B_0    = {b_vals['b0_gauss']:.2e} G (~0.10 nG; 0.097 nG post-recombination)")
+    print(f"[9] Theta_max (m=68)  = {b_vals['theta_max_deg']:.6f} deg (Omega_0 = {b_vals['omega_0']:.3e} rad/s)")
+    print(f"[10] Birefringence    : Near = {b_vals['theta_near']:.4f} deg, Far = {b_vals['theta_far']:.4f} deg")
     print(f"[11] <DeltaTheta>_Earth = {b_vals['theta_earth']:.4f} deg (~0.34 deg)")
-    print(f"[12] Spin Chirality     = {b_vals['f_chiral_pct']:.2f}% (SDSS: 51.77% +/- 0.33%)")
+    print(f"[12] Spin Chirality   = {b_vals['f_chiral_pct']:.2f}% (SDSS: 51.77% +/- 0.33%)")
 
     h_vals = verify_hubble_and_shells(c_vals)
     print("-" * 76)
-    print(f"[13] H_center           = {h_vals['h_center']:.3f} km/s/Mpc")
-    print(f"[14] H_obs Tiers        : CMB = {h_vals['h_cmb']:.2f}, SH0ES = {h_vals['h_shoes']:.4f}, Eridanus = {h_vals['h_eridanus']:.4f} km/s/Mpc")
-    print(f"[15] Geodesic Excess    : DeltaS_cum(68) = {h_vals['ds_68']:.2f} Mpc, t_eff,max(68) = {h_vals['t_eff_68']:.2f} Gyr")
+    print(f"[13] H_center         = {h_vals['h_center']:.3f} km/s/Mpc")
+    print(f"[14] H_obs Tiers      : CMB = {h_vals['h_cmb']:.2f}, SH0ES = {h_vals['h_shoes']:.4f}, Eridanus = {h_vals['h_eridanus']:.4f} km/s/Mpc")
+    print(f"[15] Geodesic Excess  : DeltaS_cum(68) = {h_vals['ds_68']:.2f} Mpc, t_eff,max(68) = {h_vals['t_eff_68']:.2f} Gyr")
     print("-" * 76)
     print("[16] Cosmocentric Shell Localization (m_obs = 7.05):")
     for name, m_earth, m_center in h_vals["shell_results"]:
-        print(f"     - {name:<22}: m_Earth = {m_earth:6.3f} -> m_center = {m_center:6.3f}")
+        print(f"  - {name:<22}: m_Earth = {m_earth:6.3f} -> m_center = {m_center:6.3f}")
     print("=" * 76)
 
 

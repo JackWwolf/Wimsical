@@ -1,12 +1,9 @@
 {
-  "title": "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5 Master Monograph)",
-  "description": "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5) unifies gravitational, geometric-elastic, thermodynamic-entropic, and chiral magnetohydrodynamic interactions via a single 4D covariant action with zero free fudge parameters. Grounded in Bose-Einstein quantum statistics, classical Sturm-Liouville boundary-value theory, and observational cosmology, GEE v7.5 resolves 40 universal astrophysical benchmarks, passes a 53-system multi-population forensic audit across 9 cosmic regimes, and achieves 100% zero-outlier alignment (0.01 sigma to 0.39 sigma) across 21 premier gravitational lenses and supervoids via full 3D spherical standing-wave interference.",
+  "title": "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.1 Revised Master Monograph)",
   "upload_type": "publication",
-  "publication_type": "report",
-  "publication_date": "2026-11-29",
-  "version": "7.5",
-  "access_right": "open",
-  "license": "cc-by-4.0",
+  "publication_type": "workingpaper",
+  "version": "v7.5.1",
+  "description": "<p><strong>WIMSICAL (The Global Geometric-Entropic-Electromagnetic Model, GEE v7.5.1)</strong> unifies gravitational curvature interactions, geometric elastic bounce dynamics, thermodynamic-informational entropic interactions, and chiral magnetohydrodynamics (Chiral MHD) through a single four-dimensional covariant action principle (&delta;S_GEE / &delta;g<sup>&mu;&nu;</sup> = 0) operating under the strict premise of <strong>Zero Free Fudge Parameters</strong>.</p><p>Grounded in Bose-Einstein quantum statistics, classical Sturm-Liouville boundary-value theory, and observational cosmology, GEE v7.5.1 derives all locked constants from first principles (&alpha;<sub>ent</sub> = 0.41850223, &epsilon;<sub>0</sub> = 0.08370045, g<sub>ent</sub> = 1.184 &times; 10<sup>&minus;10</sup> m/s<sup>2</sup>, &lambda;<sub>0</sub> = 417.00 Mpc / 1.360 Gly across 68 concentric spherical standing-wave shells), resolves the Hubble tension (67.40 to 73.04 and Eridanus Void 77.27 km/s/Mpc), derives achromatic cosmic birefringence (&langle;&Delta;&Theta;&rangle;<sub>Earth</sub> = 0.3387&deg; &approx; 0.34&deg;) and galactic spin chirality (51.75%) forward via Copernican reference frame inversion, establishes decoupled macro-cycle chronology and de-waved true radial shell coordinates, and passes a 53-system multi-population forensic audit with zero outliers.</p>",
   "creators": [
     {
       "name": "Chen, Yen-Hao",
@@ -15,14 +12,23 @@
     }
   ],
   "keywords": [
+    "Quantum Gravity",
+    "Entropic Gravity",
+    "Cosmic Birefringence",
+    "Hubble Tension",
+    "Spherical Standing Waves",
+    "Chiral Magnetohydrodynamics",
     "WIMSICAL",
-    "Geometric-Entropic-Electromagnetic Model",
-    "GEE v7.5",
-    "Zero-Free-Parameter Cosmology",
-    "Sturm-Liouville Boundary Eigenmodes",
-    "3D Spherical Standing-Wave Interference",
-    "Quantum-Bounce Horizon",
-    "Bose-Einstein Blackbody Cavity"
+    "GEE v7.5.1"
   ],
-  "language": "eng"
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/JackWwolf/Wimsical",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
 }

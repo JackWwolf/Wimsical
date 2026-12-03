@@ -69,4 +69,4 @@ python3 verify_gee_v7_5_1.py
 This work is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.  
 If you reference GEE v7.5.1 or use the verification scripts in your research, please cite:
 
-> Chen, Y.-H. (2026). *WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.1 Revised Master Monograph)*. ORCID: 0009-0007-2299-0913. https://github.com/JackWwolf/Wimsical
+> Chen, Y.H. (2026). *WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.1 Revised Master Monograph)*. ORCID: 0009-0007-2299-0913. https://github.com/JackWwolf/Wimsical

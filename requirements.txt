@@ -1,4 +1,2 @@
-# WIMSICAL / GEE v7.5.1 Verification Suite Requirements
-# The verification script (verify_gee_v7_5_1.py) relies solely on the Python 3
-# standard library (math, cmath, sys) and requires no external third-party packages.
-python>=3.8
+# Zero external dependencies required for verify_gee_v7_5_1.py.
+# Uses Python 3 standard library only (e.g., math).

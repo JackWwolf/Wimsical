@@ -1,34 +1,24 @@
 {
-  "title": "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.1 Revised Master Monograph)",
-  "upload_type": "publication",
-  "publication_type": "workingpaper",
-  "version": "v7.5.1.1",
-  "description": "<p><strong>WIMSICAL (The Global Geometric-Entropic-Electromagnetic Model, GEE v7.5.1)</strong> unifies gravitational curvature interactions, geometric elastic bounce dynamics, thermodynamic-informational entropic interactions, and chiral magnetohydrodynamics (Chiral MHD) through a single four-dimensional covariant action principle (&delta;S_GEE / &delta;g<sup>&mu;&nu;</sup> = 0) operating under the strict premise of <strong>Zero Free Fudge Parameters</strong>.</p><p>Grounded in Bose-Einstein quantum statistics, classical Sturm-Liouville boundary-value theory, and observational cosmology, GEE v7.5.1 derives all locked constants from first principles (&alpha;<sub>ent</sub> = 0.41850223, &epsilon;<sub>0</sub> = 0.08370045, g<sub>ent</sub> = 1.120 &times; 10<sup>&minus;10</sup> m/s<sup>2</sup>, &lambda;<sub>0</sub> = 417.00 Mpc / 1.360 Gly across 68 concentric spherical standing-wave shells), resolves the Hubble tension (67.40 to 73.04 and Eridanus Void 77.27 km/s/Mpc), derives achromatic cosmic birefringence (&langle;&Delta;&Theta;&rangle;<sub>Earth</sub> = 0.3387&deg; &approx; 0.34&deg;) and galactic spin chirality (51.75%) forward via Copernican reference frame inversion, establishes decoupled macro-cycle chronology and de-waved true radial shell coordinates, and passes a 53-system multi-population forensic audit with zero outliers.</p>",
-  "creators": [
-    {
-      "name": "Chen, Y. H.",
-      "affiliation": "Independent Researcher, Hsinchu, Taiwan",
-      "orcid": "0009-0007-2299-0913"
-    }
-  ],
-  "keywords": [
-    "Quantum Gravity",
-    "Entropic Gravity",
-    "Cosmic Birefringence",
-    "Hubble Tension",
-    "Spherical Standing Waves",
-    "Chiral Magnetohydrodynamics",
-    "WIMSICAL",
-    "GEE v7.5.1"
-  ],
-  "license": "CC-BY-4.0",
-  "access_right": "open",
-  "language": "eng",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/JackWwolf/Wimsical",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    }
-  ]
+"title": "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.2 Unified Master Monograph)",
+"version": "v7.5.2",
+"description": "A covariant, zero-free-parameter cosmology and astrophysics framework unifying gravitational curvature, geometric elastic bounce dynamics, entropic mechanics, and chiral magnetohydrodynamics via 68-shell 3D spherical standing-wave interference and Eccentric Moire waveguide oblique shell-slicing ('onion-slicing') corrections across 48 observations and DESI DR1 windows.",
+"creators": [
+{
+"name": "Chen, Yen-Hao",
+"affiliation": "Independent Researcher, Hsinchu, Taiwan",
+"orcid": "0009-0007-2299-0913"
+}
+],
+"license": "CC-BY-4.0",
+"keywords": [
+"cosmology",
+"astrophysics",
+"zero-free-parameter",
+"spherical standing waves",
+"oblique shell-slicing",
+"gravitational lensing",
+"cosmic birefringence",
+"DESI DR1",
+"chiral MHD"
+]
 }

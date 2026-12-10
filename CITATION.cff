@@ -1,37 +1,21 @@
 cff-version: 1.2.0
-message: "If you use this theoretical framework, monograph, or verification suite in your research, please cite it as below."
-type: software
-title: "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.1 Revised Master Monograph)"
-version: "v7.5.1.1"
-date-released: "2026-12-03"
+message: "If you use this monograph or framework in your work, please cite it as below."
+title: "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.2 Unified Master Monograph)"
+version: "v7.5.2"
+date-released: "2026-12-10"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/JackWwolf/Wimsical"
-url: "https://github.com/JackWwolf/Wimsical"
-abstract: >-
-  WIMSICAL (The Global Geometric-Entropic-Electromagnetic Model, GEE v7.5.1) unifies
-  gravitational curvature interactions, geometric elastic bounce dynamics,
-  thermodynamic-informational entropic interactions, and chiral magnetohydrodynamics
-  (Chiral MHD) through a single four-dimensional covariant action principle
-  operating under the strict premise of Zero Free Fudge Parameters. Grounded in
-  Bose-Einstein quantum statistics, classical Sturm-Liouville boundary-value theory,
-  and observational cosmology, GEE v7.5.1 derives all locked constants from first
-  principles, resolves the Hubble tension, derives achromatic cosmic birefringence
-  (0.3387 deg) and galactic spin chirality (51.75%) forward via Copernican reference
-  frame inversion, establishes decoupled macro-cycle chronology and de-waved true
-  radial shell coordinates, and passes a 53-system multi-population forensic audit
-  with zero outliers.
 authors:
-  - family-names: "Chen"
-    given-names: "Y. H."
-    email: "jackwolf1970@gmail.com"
-    orcid: "https://orcid.org/0009-0007-2299-0913"
-    affiliation: "Independent Researcher, Hsinchu, Taiwan"
+￼ family-names: "Chen"
+given-names: "Yen-Hao"
+affiliation: "Independent Researcher, Hsinchu, Taiwan"
+orcid: "https://orcid.org/0009-0007-2299-0913"
 keywords:
-  - "Quantum Gravity"
-  - "Entropic Gravity"
-  - "Cosmic Birefringence"
-  - "Hubble Tension"
-  - "Spherical Standing Waves"
-  - "Chiral Magnetohydrodynamics"
-  - "WIMSICAL"
-  - "GEE v7.5.1"
+￼ cosmology
+￼ astrophysics
+￼ zero-free-parameter
+￼ spherical standing waves
+￼ oblique shell-slicing
+￼ gravitational lensing
+￼ cosmic birefringence
+￼ DESI DR1

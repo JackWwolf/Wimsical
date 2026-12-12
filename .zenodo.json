@@ -1,24 +1,25 @@
 {
-"title": "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.2 Unified Master Monograph)",
-"version": "v7.5.2",
-"description": "A covariant, zero-free-parameter cosmology and astrophysics framework unifying gravitational curvature, geometric elastic bounce dynamics, entropic mechanics, and chiral magnetohydrodynamics via 68-shell 3D spherical standing-wave interference and Eccentric Moire waveguide oblique shell-slicing ('onion-slicing') corrections across 48 observations and DESI DR1 windows.",
-"creators": [
-{
-"name": "Chen, Yen-Hao",
-"affiliation": "Independent Researcher, Hsinchu, Taiwan",
-"orcid": "0009-0007-2299-0913"
-}
-],
-"license": "CC-BY-4.0",
-"keywords": [
-"cosmology",
-"astrophysics",
-"zero-free-parameter",
-"spherical standing waves",
-"oblique shell-slicing",
-"gravitational lensing",
-"cosmic birefringence",
-"DESI DR1",
-"chiral MHD"
-]
+  "title": "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.3 Complete Revised Master Monograph)",
+  "version": "v7.5.3",
+  "description": "Complete revised master monograph for GEE v7.5.3 refining the causal interface between the 0th-Ring spatial standing-wave mold and 1st-Ring baryonic matter: macroscopic standing-wave gradients do not mechanically push or drive gravity-dominated particles or mature galaxies, acting at most as an ultra-weak early precursor for microscopic particles and diffuse dust before a seesaw-like smooth handover to Newtonian and General Relativistic gravity, alongside optical and blind-zone verification across observations and DESI DR1 windows.",
+  "creators": [
+    {
+      "name": "Chen, Yen-Hao",
+      "affiliation": "Independent Researcher, Hsinchu, Taiwan",
+      "orcid": "0009-0007-2299-0913"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "cosmology",
+    "astrophysics",
+    "zero-free-parameter",
+    "spherical standing waves",
+    "scale-gradient decoupling",
+    "gravitational dominance",
+    "gravitational lensing",
+    "cosmic birefringence",
+    "DESI DR1",
+    "chiral MHD"
+  ]
 }

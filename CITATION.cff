@@ -1,21 +1,22 @@
 cff-version: 1.2.0
 message: "If you use this monograph or framework in your work, please cite it as below."
-title: "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.2 Unified Master Monograph)"
-version: "v7.5.2"
-date-released: "2026-12-10"
+title: "WIMSICAL: The Global Geometric-Entropic-Electromagnetic Model (GEE v7.5.3 Complete Revised Master Monograph)"
+version: "v7.5.3"
+date-released: "2026-12-12"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/JackWwolf/Wimsical"
 authors:
-￼ family-names: "Chen"
-given-names: "Yen-Hao"
-affiliation: "Independent Researcher, Hsinchu, Taiwan"
-orcid: "https://orcid.org/0009-0007-2299-0913"
+  - family-names: "Chen"
+    given-names: "Yen-Hao"
+    affiliation: "Independent Researcher, Hsinchu, Taiwan"
+    orcid: "https://orcid.org/0009-0007-2299-0913"
 keywords:
-￼ cosmology
-￼ astrophysics
-￼ zero-free-parameter
-￼ spherical standing waves
-￼ oblique shell-slicing
-￼ gravitational lensing
-￼ cosmic birefringence
-￼ DESI DR1
+  - cosmology
+  - astrophysics
+  - zero-free-parameter
+  - spherical standing waves
+  - scale-gradient decoupling
+  - gravitational dominance
+  - gravitational lensing
+  - cosmic birefringence
+  - DESI DR1
